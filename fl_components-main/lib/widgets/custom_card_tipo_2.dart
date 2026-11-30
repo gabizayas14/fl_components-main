@@ -2,7 +2,11 @@ import 'package:fl_components/theme/app_theme.dart';
 import 'package:flutter/material.dart';
 
 class CustomCardTipo2 extends StatelessWidget {
-  const CustomCardTipo2({super.key});
+
+  final String imageURL; 
+  final String? nombre;
+
+  const CustomCardTipo2({super.key, required this.imageURL, this.nombre});
 
   @override
   Widget build(BuildContext context) {
@@ -15,7 +19,7 @@ class CustomCardTipo2 extends StatelessWidget {
       child: Column(
         children: [
           FadeInImage(
-            image: NetworkImage('https://content.elmueble.com/medio/2023/03/29/chihuahua-de-color-blanco-y-tostado_4093fa98_230329114730_1000x1500.jpg'),
+            image: NetworkImage(imageURL),
             placeholder: AssetImage('assets/jar-loading.gif'),
             width: double.infinity,
             height: 900,
