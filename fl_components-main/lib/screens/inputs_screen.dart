@@ -32,7 +32,9 @@ class InputsScreen extends StatelessWidget {
                 labelText: 'Nombre',
                 hintText: 'Nombre del usuario',
                 suffixIcon: Icons.people_outlined,
-                icon: Icons.person_outlined,
+                icon: Icons.person_outlined, 
+                formProperty: 'Nombre', 
+                formValues: formValues,
               ),
               SizedBox(height: 30),
           
@@ -41,6 +43,8 @@ class InputsScreen extends StatelessWidget {
                 hintText: 'Apellido del usuario',
                 suffixIcon: Icons.people_outlined,
                 icon: Icons.person_outline,
+                formProperty: 'Apellido', 
+                formValues: formValues,
               ),
               SizedBox(height: 30),
           
@@ -50,6 +54,8 @@ class InputsScreen extends StatelessWidget {
                 suffixIcon: Icons.alternate_email_outlined,
                 icon: Icons.email_outlined,
                 keyboardType: TextInputType.emailAddress,
+                formProperty: 'Correo', 
+                formValues: formValues,
               ),
               SizedBox(height: 30),
           
@@ -60,6 +66,8 @@ class InputsScreen extends StatelessWidget {
                 icon: Icons.lock_outline,
                 keyboardType: TextInputType.visiblePassword,
                 obscureText: true,
+                formProperty: 'Contraseña', 
+                formValues: formValues,
               ),
               SizedBox(height: 50),
           
