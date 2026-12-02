@@ -56,6 +56,23 @@ class AppTheme {
         )
       ),
       border: OutlineInputBorder()
+    ),
+
+    sliderTheme: SliderThemeData(
+      activeTrackColor: primary,
+      thumbColor: primary,
+      overlayColor: primary.withOpacity(0.2),
+      valueIndicatorColor: primary,
+    ),
+
+    switchTheme: SwitchThemeData(
+      thumbColor: MaterialStateProperty.resolveWith((states) {
+        if (states.contains(MaterialState.selected)) {
+          return primary;
+        }
+        return Colors.grey;
+      })
     )
+
   );
 }
