@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:fl_components/widgets/widgets.dart';
 
 class InputsScreen extends StatelessWidget {
    
@@ -14,46 +15,38 @@ class InputsScreen extends StatelessWidget {
         padding: EdgeInsets.symmetric(horizontal: 20, vertical: 10),
         child: Column(
           children: [
-            TextFormField(
-              autofocus: true,
-              textCapitalization: TextCapitalization.words,
-              onChanged: (value) {
-                print(value);
-              },
-              validator: (value) {
-                if (value!.length < 3) 
-                return 'Mínimo 3 caracteres';
-              },
-              autovalidateMode: AutovalidateMode.onUserInteraction,
-              decoration: InputDecoration(
-                labelText: 'Nombre',
-                hintText: 'Nombre del usuario',
-                helperText: 'Solo es el nombre',
-                suffixIcon: Icon(Icons.people_outlined),
-                icon: Icon(Icons.person_outlined),
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.only(
-                    bottomLeft: Radius.circular(10),
-                    topRight: Radius.circular(10)
-                  )
-                )
-              ),
+            CustomTextFormField(
+              labelText: 'Nombre',
+              hintText: 'Nombre del usuario',
+              suffixIcon: Icons.people_outlined,
+              icon: Icons.person_outlined,
             ),
             SizedBox(height: 30),
-            TextFormField(
-              decoration: InputDecoration(
-                labelText: 'Apellido',
-                hintText: 'Apellido del usuario',
-                helperText: 'Solo es el apellido',
-                suffixIcon: Icon(Icons.people_outlined),
-                icon: Icon(Icons.person_outlined),
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.only(
-                    bottomLeft: Radius.circular(10),
-                    topRight: Radius.circular(10)
-                  )
-                )
-              ),
+
+            CustomTextFormField(
+              labelText: 'Apellido',
+              hintText: 'Apellido del usuario',
+              suffixIcon: Icons.people_outlined,
+              icon: Icons.person_outline,
+            ),
+            SizedBox(height: 30),
+
+            CustomTextFormField(
+              labelText: 'Correo',
+              hintText: 'Correo del usuario',
+              suffixIcon: Icons.alternate_email_outlined,
+              icon: Icons.email_outlined,
+              keyboardType: TextInputType.emailAddress,
+            ),
+            SizedBox(height: 30),
+
+            CustomTextFormField(
+              labelText: 'Contraseña',
+              hintText: 'Contraseña del usuario',
+              suffixIcon: Icons.lock_outline,
+              icon: Icons.lock_outline,
+              keyboardType: TextInputType.visiblePassword,
+              obscureText: true,
             ),
           ],
         ),
