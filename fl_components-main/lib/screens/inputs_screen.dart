@@ -17,10 +17,26 @@ class InputsScreen extends StatelessWidget {
             TextFormField(
               autofocus: true,
               textCapitalization: TextCapitalization.words,
+              onChanged: (value) {
+                print(value);
+              },
+              validator: (value) {
+                if (value!.length < 3) 
+                return 'Mínimo 3 caracteres';
+              },
+              autovalidateMode: AutovalidateMode.onUserInteraction,
               decoration: InputDecoration(
                 labelText: 'Nombre',
                 hintText: 'Nombre del usuario',
                 helperText: 'Solo es el nombre',
+                suffixIcon: Icon(Icons.people_outlined),
+                icon: Icon(Icons.person_outlined),
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.only(
+                    bottomLeft: Radius.circular(10),
+                    topRight: Radius.circular(10)
+                  )
+                )
               ),
             ),
             SizedBox(height: 30),
@@ -29,6 +45,14 @@ class InputsScreen extends StatelessWidget {
                 labelText: 'Apellido',
                 hintText: 'Apellido del usuario',
                 helperText: 'Solo es el apellido',
+                suffixIcon: Icon(Icons.people_outlined),
+                icon: Icon(Icons.person_outlined),
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.only(
+                    bottomLeft: Radius.circular(10),
+                    topRight: Radius.circular(10)
+                  )
+                )
               ),
             ),
           ],
