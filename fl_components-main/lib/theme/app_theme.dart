@@ -73,6 +73,5 @@ class AppTheme {
         return Colors.grey;
       })
     )
-
   );
 }
