@@ -1,7 +1,6 @@
 import 'package:fl_components/theme/app_theme.dart';
 import 'package:flutter/material.dart';
 
-
 class CustomCardTipo1 extends StatelessWidget {
   const new({
     super.key,
@@ -13,38 +12,30 @@ class CustomCardTipo1 extends StatelessWidget {
       child: Column(
         children: [
           ListTile(
-            leading: Icon(Icons.add_road, color: AppTheme.primary,),
+            leading: Icon(Icons.highlight_outlined, color: AppTheme.primary,),
             title: Text('Aqui va el titulo del card'),
-            subtitle: Text('Incididunt sint dolore deserunt ea.'),
+            subtitle: Text('Cillum laborum reprehenderit excepteur mollit et eu consectetur. Laborum proident ex minim enim eiusmod nisi ullamco sint. Ex aliquip anim qui velit ex Lorem veniam nulla anim amet ex ad eu ipsum.'),
           ),
 
-
-        Padding(
-          padding: const EdgeInsetsGeometry.only(right: 20.0),
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.end,
-            children: [
-              TextButton(
-                onPressed:(){
-                },
-                style: TextButton.styleFrom(
-                  
+          Padding(
+            padding: const EdgeInsets.only(right: 20.0),
+            child: Row( 
+              mainAxisAlignment: MainAxisAlignment.end,
+              children: [
+                TextButton(
+                  onPressed:() {
+                    
+                  }, 
+                  child: Text('Ok')
                 ),
-                child: Text('Ok')
-              ),
-
-              TextButton(
-                onPressed:(){
-
-                },
-                style: TextButton.styleFrom(
-                  //backgroundColor: Colors.red
+                TextButton(
+                  onPressed:() {
+                    
+                  }, 
+                  child: Text('Cancelar')
                 ),
-                child: Text('Cancelar')
-              ),
-            ],
+            ],),
           )
-        )
         ],
       ),
     );

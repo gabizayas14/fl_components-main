@@ -4,16 +4,30 @@ class AlertScreen extends StatelessWidget {
    
   const AlertScreen({Key? key}) : super(key: key);
 
-  void displaydialog(BuildContext context) {
+  void displayDialog(BuildContext context){
     showDialog(
-      barrierDismissible: true,
-      context: context,
+      barrierDismissible: false,
+      context: context, 
       builder: (context){
         return AlertDialog(
-          title: Text('Alertaaa!!!'),
-          content: Text('Este es el contenido del mensaje de alerta'),
+          title: Text('Alerta'),
+          shape: RoundedRectangleBorder( borderRadius: BorderRadiusDirectional.circular(10)),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text('Este es el contenido del mensaje de alerta'),
+              SizedBox( height: 20,),
+              FlutterLogo( size: 100,)
+            ],
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context), 
+              child: Text('Cancelar')
+            )
+          ],
         );
-      },
+      }
     );
   }
   
@@ -21,14 +35,12 @@ class AlertScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Center(
-        child: ElevatedButton(
-          onPressed: displaydialog,
-          child: Text('Mostrar alerta', style: TextStyle(color: Colors.white),)
-        )
+         child: ElevatedButton(
+          onPressed: () => displayDialog(context),
+          child: Text('Mostrar alerta', style: TextStyle( color: Colors.white),))
       ),
-
       floatingActionButton: FloatingActionButton(
-        child: Icon(Icons.close),
+        child: Icon( Icons.close ),
         onPressed: () => Navigator.pop(context)
       ),
     );

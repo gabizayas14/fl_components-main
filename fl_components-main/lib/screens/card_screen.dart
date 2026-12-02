@@ -8,27 +8,27 @@ class CardScreen extends StatelessWidget {
   
   @override
   Widget build(BuildContext context) {
-    return  Scaffold(
+    return Scaffold(
       appBar: AppBar(
-        title: Text('Tarjetas (cards)'), 
+        title: Text('Tarjetas (cards)'),
       ),
       body: ListView(
-        padding: EdgeInsets.symmetric(horizontal: 10, vertical: 20),
-         children: [
+        padding: EdgeInsets.symmetric( horizontal: 20, vertical: 10),
+        children: [
           CustomCardTipo1(),
           SizedBox(height: 10,),
-          CustomCardTipo2(nombre: 'Jack Russel Terrier', imageURL: 'https://content.elmueble.com/medio/2023/07/17/perro-jack-russell-terrier_00000000_eed645f2_230717142228_1000x1500.jpg',),
+          CustomCardTipo2(imageUrl: 'https://i.redd.it/s2qbjo13ju1d1.jpg',),
           SizedBox(height: 10,),
-          CustomCardTipo2(nombre: 'Boston Terrier', imageURL: 'https://content.elmueble.com/medio/2025/01/29/boston-terrier_c5bee00e_1831176667_250129103751_1000x1334.webp',),
+          CustomCardTipo2(nombre: 'Perro salchicha', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f4/MiniDachshund1_wb.jpg',),
           SizedBox(height: 10,),
-          CustomCardTipo2(nombre: 'Pekinés', imageURL: 'https://content.elmueble.com/medio/2023/11/07/perro-pekines_b1d45f9f_231107142930_1000x665.jpg',),
+          CustomCardTipo2(nombre: 'Pastor Alemán', imageUrl: 'https://www.terranea.es/assets/images/razas/pastor_aleman2.jpg',),
           SizedBox(height: 10,),
-          CustomCardTipo2(nombre: 'Pomerania', imageURL: 'https://content.elmueble.com/medio/2023/03/29/un-perro-de-la-raza-pomerania_00000000_bf6fd9e2_230329114910_1000x1500.jpg',),
+          CustomCardTipo2(nombre: 'Golden Retriever', imageUrl: 'https://misanimales.com/wp-content/uploads/2021/07/golden-retriever-valla-768x576.jpg',),
           SizedBox(height: 10,),
-          CustomCardTipo2(nombre: 'Rat Terrier', imageURL: 'https://content.elmueble.com/medio/2024/01/11/rat-terrier_342f336c_240111130918_1000x784.jpg',),
-          SizedBox(height: 10,),
-         ],
-      ),
+          CustomCardTipo2(nombre: 'Bulldog', imageUrl: 'https://content.elmueble.com/medio/2023/06/12/bulldog-ingles_f38c66c6_230612200058_1000x667.jpg',),
+        ],
+      )
     );
   }
 }
+
