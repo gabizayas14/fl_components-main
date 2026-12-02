@@ -63,13 +63,16 @@ class InputsScreen extends StatelessWidget {
               ),
               SizedBox(height: 50),
           
-              FloatingActionButton(
+              ElevatedButton(
                 onPressed: () {
-                  if (myFormKey.currentState!.validate()) {
-                    print(formValues);
-                  } else {
+
+                  FocusScope.of(context).requestFocus(FocusNode());
+                  
+                  if (!myFormKey.currentState!.validate()) {
                     print('Formulario no válido');
+                    return;
                   }
+                  print(formValues);
                 },
                 child: SizedBox(
                   width: double.infinity,
